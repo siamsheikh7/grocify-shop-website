@@ -16,7 +16,6 @@ const AboutPageInformation = () => {
                         <div className='flex-1 p-2'>
                             <img src={about_img_2} alt="" />
                         </div>
-
                     </div>
             <div className='flex-1'>
                 <div>

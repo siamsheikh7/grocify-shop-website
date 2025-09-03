@@ -19,7 +19,7 @@ const Home = () => {
       <Products/>
       <Banner/>
       <Process/>
-      <Testimonials/>
+     
       <Footer/>
       <About/>
         
