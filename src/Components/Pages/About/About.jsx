@@ -1,10 +1,15 @@
 import React from 'react';
+import AboutPageHero from '../../AboutPage/AboutPageHero';
+import AboutPageInformation from '../../AboutPage/AboutPageInformation';
 
 const About = () => {
   return (
-    <div>
-        
-    </div>
+    <>
+    <AboutPageHero/>
+    <AboutPageInformation/>
+
+
+    </>
   )
 }
 

@@ -7,9 +7,9 @@ import Button from '../../Button/Button';
 const Category = () => {    
     const renderCards = category.map(card=>{
         return(
-            <div className='flex-1 '>
-                <div >
-                    <img src={card.image} alt="" />
+            <div className='flex-1 basis-[300px]' key={card.id}>
+                <div className='w-full min-h-[30vh] relative -mb-10'>
+                    <img src={card.image} alt="" className='absolute bottom-0' />
                 </div>
                 <div className='bg-zinc-100 pt-17 p-8 rounded-xl'>
                     <h3 className='text-zinc-800 text-3xl font-semibold'>{card.title}</h3>
@@ -19,6 +19,7 @@ const Category = () => {
             </div>
         )
     });
+
   return (
     <div>
         <section>
@@ -27,11 +28,9 @@ const Category = () => {
                     <h2 className='md:text-5xl text-[2.5rem] font-bold '><span className='text-orange-500'>Shop</span> by Category</h2>
                     <div className='w-34 h-1 bg-orange-300 md:mt-6 mt-4 ml-auto'></div>
                 </div>
-                <div className='flex gap-10 max-w-6xl mx-auto px-10 mt-15'>
+                <div className='flex flex-wrap gap-10 max-w-6xl mx-auto px-10 md:mt-15'>
                     {renderCards}
                 </div>
-
-
             </div>
         </section>
         
@@ -58,7 +57,7 @@ const category = [
     {
         id: 3,
         title: 'Dairy & Eggs',
-        description: 'Eggs are nutrient-rich, versatile foods with protein, vitamins, and minerals. Their smooth shells protect yolk and whites, used worldwide in cooking.',
+        description: 'Eggs are nutrient-rich, versatile foods with protein, vitamins, and minerals. Their smooth shells protect yolk and whites, used worldwide in cooking. lorem taste and numerous',
         image: Category_img_3
     }
 ]
