@@ -14,7 +14,7 @@ const Category = () => {
                 <div className='bg-zinc-100 pt-17 p-8 rounded-xl'>
                     <h3 className='text-zinc-800 text-3xl font-semibold'>{card.title}</h3>
                     <p className='text-zinc-600 mt-3 mb-9'>{card.description}</p>
-                    <Button content='See All'/>
+                    <a href="/fruits" className='bg-gradient-to-b from-orange-400 to-orange-500 text-white px-6 py-2 rounded-lg md:text-lg text-md cursor-pointer transition-all duration-300 hover:scale-105 hover:to-orange-600'>See All</a>
                 </div>
             </div>
         )

@@ -23,10 +23,10 @@ const Navbar = () => {
         <div className="logo-design"><a href="#" className='text-3xl font-bold '>Gr<span className='text-orange-500 uppercase'>O</span>cify</a></div>
         <div className="menu-design">
             <ul className='md:flex items-center  gap-x-10 hidden'>
-                <li onClick={()=>{SetMenu("Home")}}><a href="#" className='font-semibold tracking-wide text-orange-500 '>Home</a></li>
-                <li onClick={()=>{SetMenu("about")}}><a href="#" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>About Us</a></li>
-                <li><a href="#" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>Process</a></li>
-                <li><a href="#" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>Contact Us</a></li>
+                <li onClick={()=>{SetMenu("Home")}}><a href="/home" className='font-semibold tracking-wide text-orange-500 '>Home</a></li>
+                <li onClick={()=>{SetMenu("about")}}><a href="/about" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>About Us</a></li>
+                <li><a href="/process" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>Process</a></li>
+                <li><a href="/contact" className='font-semibold tracking-wide text-zinc-800 hover:text-orange-500'>Contact Us</a></li>
             </ul>
         </div>
          <div className='right-side flex items-center gap-x-5'>

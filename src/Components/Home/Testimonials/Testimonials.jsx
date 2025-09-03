@@ -8,8 +8,7 @@ import customer_2 from '../../../assets/customer2.jpg';
 import customer_3 from '../../../assets/customer3.jpg';
 import customer_4 from '../../../assets/customer4.jpg';
 import customer_5 from '../../../assets/customer5.jpg';
-import 'swiper/css';
-import 'swiper/css/navigation';
+
 
 
 
@@ -26,14 +25,17 @@ const Testimonials = () => {
                     <div className='w-28 h-1 bg-orange-300 md:mt-6 mt-4 ml-auto'></div>
                 </div>                
             <div className='flex justify-end py-5 gap-x-2 '>
-              <button className='text-2xl text-zinc-800 rounded-lg w-11 h-11 flex justify-center font-semibold items-center bg-zinc-100 cursor-pointer hover:bg-gradient-to-b from-orange-400 to-orange-500 hover:text-white'>
+              <button className='text-2xl custom-prev text-zinc-800 rounded-lg w-11 h-11 flex justify-center font-semibold items-center bg-zinc-100 cursor-pointer hover:bg-gradient-to-b from-orange-400 to-orange-500 hover:text-white'>
                 <MdKeyboardArrowLeft />
               </button>
-              <button className='text-2xl text-zinc-800 rounded-lg w-11 h-11 flex justify-center items-center bg-zinc-100 cursor-pointer hover:bg-gradient-to-b from-orange-400 to-orange-500 hover:text-white'>
+              <button className='text-2xl custom-next text-zinc-800 rounded-lg w-11 h-11 flex justify-center items-center bg-zinc-100 cursor-pointer hover:bg-gradient-to-b from-orange-400 to-orange-500 hover:text-white'>
                 <MdKeyboardArrowRight />                
               </button>
             </div>
-            <Swiper navigation={true} modules={[Navigation]} className="mySwiper">
+            <Swiper navigation={{
+                nextEI: "custom-next",
+                prevEI: "custom-prev"
+            }} modules={[Navigation]} className="mySwiper">
               {
                 reviews.map(item=>{
                   return(
