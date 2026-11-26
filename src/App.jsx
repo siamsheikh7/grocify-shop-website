@@ -11,7 +11,7 @@ import Contact from "./Components/Pages/Contact/Contact";
 const App =()=>{
     const router = createBrowserRouter([
         {
-            path: '/home',
+            path: '/',
             element:  <Home/>,
         },
         {
